@@ -6,7 +6,7 @@
 
 ### Sommaire
 
-- [Exercice 101](Exo%20101.md)
+- [Exercice 101](Exo%20101)
 - [Exercice 102](./Exo%20102/Exo%20102.md)
 - [Exercice 103](./Exo%20103/Exo%20103.md)
 - [Exercice 104](./Exo%20104/Exo%20104.md)
