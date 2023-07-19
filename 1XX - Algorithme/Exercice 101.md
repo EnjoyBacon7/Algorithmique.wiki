@@ -5,8 +5,6 @@
 
 </div>
 
-## Exercice 101
-
 ### Enoncé
 
 Ecrire le minimum d’instructions qui permet à un robot R d’arriver à la case grise. Vous avez
