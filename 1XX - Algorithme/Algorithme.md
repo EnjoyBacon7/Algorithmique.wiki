@@ -16,6 +16,7 @@
 - [Exercice 108](Exercice%20108)
 - [Exercice 109](Exercice%20109) MF
 
+ > **_NOTE:_** NF = Non fait, PF = Partiellement fait, MF = Mal fait. Voir [README](Algorithmique#Exercices-non-faits) pour plus d'informations. Ceux qui ne sont pas dans le sommaire ne sont pas fait et ne le seront probablement pas de si tôt car ils n'apportent trop peu de choses.
 
 ### Résumé
 
