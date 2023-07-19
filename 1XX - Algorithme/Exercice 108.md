@@ -1,7 +1,8 @@
 <div align="center">
 
 [Exercice Précédent (107)](Exercice%20107) -
-[Retour aux exercices 1XX](Algorithme)
+[Retour aux exercices 1XX](Algorithme) -
+[Exercice Suivant (109)](Exercice%20109)
 
 </div>
 
@@ -63,6 +64,7 @@ Le bloc de base du code est enfin arrivé: Le *Si*. Comme en Français, *Si* que
 <div align="center">
 
 [Exercice Précédent (107)](Exercice%20107) -
-[Retour aux exercices 1XX](Algorithme)
+[Retour aux exercices 1XX](Algorithme) -
+[Exercice Suivant (109)](Exercice%20109)
 
 </div>
