@@ -12,7 +12,7 @@ Ecrire un DTI et un algorithme (avec une boucle) qui affiche 20 entiers saisis. 
 
 ### Corrigé
 
-Pas de DTI pour l'instant (cf. https://github.com/EnjoyBacon7/Algorithmique/wiki)
+Pas de DTI pour l'instant (cf. [README](Algorithmique#Exercices-non-faits))
 
 ```
 DEBUT
@@ -30,7 +30,7 @@ FIN
 
 ### Nouveautés
 
-Cet exercice introduit une boucle dans une boucle. Ce n'a jamais été vu, et c'est bien de montrer que c'est bien possible. Il présente aussi le principe de blindage de données, c'est à dire le fait de vérifier que les données saisies sont valides. C'est important lorsque le programme s'attend à une sorte de format de saisie. Si l'utilisateur n'entre pas le bon format, il faut pouvoir en être conscient.
+Cet exercice introduit une boucle dans une boucle. Ce n'a jamais été vu, et c'est bien de montrer que c'est bien possible. Il présente aussi le principe de blindage de données, c'est à dire le fait de vérifier que les données saisies sont valides. C'est important lorsque le programme s'attend à une sorte de format de saisie. Si l'utilisateur n'entre pas le bon format, il faut pouvoir en être conscient. Le "TANT QUE" est une instruction qui se répètera *tant que* la condition est vraie.
 
 <div align="center">
 

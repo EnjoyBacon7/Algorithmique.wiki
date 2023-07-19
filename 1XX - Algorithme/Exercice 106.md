@@ -12,7 +12,7 @@ Ecrire un DTI et une ACD qui saisit un entier et affiche à l’écran la factor
 
 ### Corrigé
 
-Pas de corrigé pour l'instant (cf. https://github.com/EnjoyBacon7/Algorithmique/wiki)
+Pas de corrigé pour l'instant (cf. [README](Algorithmique#Exercices-non-faits))
 
 ### Nouveautés
 
