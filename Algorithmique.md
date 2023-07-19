@@ -12,3 +12,19 @@ Les ACD et DTIs demandés ne sont pas faits (par manque de temps).
 ## Sommaire
 
  - [Décomposition de Problème et Algorithme (101 - 117)](Algorithme)
+
+ <!-- 
+
+Needs to be done for every exercise:
+
+In main.c:
+    - Return 0;
+    - Comments
+    - Remove any and all accents (outside comments)
+    - Add '\n' to all prints
+
+In md:
+    - Ex number (## Exercice 304)
+    - Navigation menu
+
+-->
