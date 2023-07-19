@@ -1,7 +1,8 @@
 <div align="center">
 
 [Exercice Précédent (105)](Exercice%20105) -
-[Retour aux exercices 1XX](Algorithme)
+[Retour aux exercices 1XX](Algorithme) -
+[Exercice Suivant (107)](Exercice%20107)
 
 </div>
 
@@ -18,6 +19,7 @@ Pas de corrigé pour l'instant (cf. https://github.com/EnjoyBacon7/Algorithmique
 <div align="center">
 
 [Exercice Précédent (105)](Exercice%20105) -
-[Retour aux exercices 1XX](Algorithme)
+[Retour aux exercices 1XX](Algorithme) -
+[Exercice Suivant (107)](Exercice%20107)
 
 </div>
