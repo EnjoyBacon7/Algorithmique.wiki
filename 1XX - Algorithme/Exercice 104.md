@@ -27,6 +27,7 @@ Dans le cas de la boucle, "Pour X fois Faire...Bloc instructions...Fin Pour",
 
 ### Corrigé
 
+```
 DEBUT
     Pour 5 fois Faire
         Avancer à droite
@@ -34,6 +35,7 @@ DEBUT
     Fin Pour
     Avancer à droite
 FIN
+```
 
 ### Nouveautés
 
