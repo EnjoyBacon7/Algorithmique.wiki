@@ -4,8 +4,6 @@
 
 </div>
 
-## Décomposition de Problème et Algorithme (101 - 117)
-
 ### Sommaire
 
 - [Exercice 101](./Exo%20101/Exo%20101.md)

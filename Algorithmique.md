@@ -1,5 +1,3 @@
-# Algorithmique
-
 Ce wiki a pour but de donner des précisions sur les corrigés fournis dans le repo.
 
 Discord : enjoybacon7
