@@ -19,7 +19,7 @@ Pas de corrigé pour l'instant (cf. [README](Algorithmique#Exercices-non-faits))
 <div align="center">
 
 [Exercice Précédent (101)](Exercice%20101) -
-[Retour aux exercices 1XX](Algorithme)
+[Retour aux exercices 1XX](Algorithme) -
 [Exercice Suivant (103)](Exercice%20103)
 
 </div>
