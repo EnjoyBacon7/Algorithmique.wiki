@@ -1,7 +1,8 @@
 <div align="center">
 
 [Exercice Précédent (104)](Exercice%20104) -
-[Retour aux exercices 1XX](Algorithme)
+[Retour aux exercices 1XX](Algorithme) -
+[Exercice Suivant (106)](Exercice%20106)
 
 </div>
 
@@ -34,6 +35,7 @@ Cet exercice introduit une boucle dans une boucle. Ce n'a jamais été vu, et c'
 <div align="center">
 
 [Exercice Précédent (104)](Exercice%20104) -
-[Retour aux exercices 1XX](Algorithme)
+[Retour aux exercices 1XX](Algorithme) -
+[Exercice Suivant (106)](Exercice%20106)
 
 </div>

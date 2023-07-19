@@ -7,10 +7,11 @@
 ### Sommaire
 
 - [Exercice 101](Exercice%20101)
-- [Exercice 102](Exercice%20102)
-- [Exercice 103](Exercice%20103)
+- [Exercice 102](Exercice%20102) NF
+- [Exercice 103](Exercice%20103) PF
 - [Exercice 104](Exercice%20104)
-- [Exercice 105](Exercice%20105)
+- [Exercice 105](Exercice%20105) PF
+- [Exercice 106](Exercice%20106) NF
 
 
 ### Résumé
