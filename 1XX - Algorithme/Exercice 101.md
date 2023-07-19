@@ -1,7 +1,7 @@
 <div align="center">
 
-[Retour aux exercices 1XX](../README.md) -
-[Exercice Suivant (102)](../Exo%20102/Exo%20102.md)
+[Retour aux exercices 1XX](Algorithme) -
+[Exercice Suivant (102)](Exercice%20102)
 
 </div>
 
@@ -18,7 +18,7 @@ ces instructions à votre disposition :
 - Descendre d’une case
 
 
-![Board](/Images/Ex101_Board.png)
+![Board](Ex101_Board)
 
 ### Corrigé
 
@@ -36,7 +36,7 @@ Ce qu'il faut tirer de cet exercice est que l'algorithmique nécessite une réfl
 
 <div align="center">
 
-[Retour aux exercices 1XX](../README.md) -
-[Exercice Suivant (102)](../Exo%20102/Exo%20102.md)
+[Retour aux exercices 1XX](Algorithme) -
+[Exercice Suivant (102)](Exercice%20102)
 
 </div>
