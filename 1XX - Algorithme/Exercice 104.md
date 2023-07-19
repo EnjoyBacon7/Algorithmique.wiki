@@ -1,7 +1,8 @@
 <div align="center">
 
 [Exercice Précédent (103)](Exercice%20103) -
-[Retour aux exercices 1XX](Algorithme)
+[Retour aux exercices 1XX](Algorithme) -
+[Exercice Suivant (105)](Exercice%20105)
 
 </div>
 
@@ -44,6 +45,7 @@ On implémente ici le principe de boucles. Les boucles sont un principe fondamen
 <div align="center">
 
 [Exercice Précédent (103)](Exercice%20103) -
-[Retour aux exercices 1XX](Algorithme)
+[Retour aux exercices 1XX](Algorithme) -
+[Exercice Suivant (105)](Exercice%20105)
 
 </div>
