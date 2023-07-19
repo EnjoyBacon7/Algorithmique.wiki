@@ -24,7 +24,7 @@ Ecrire le minimum d’instructions qui permet à un robot R d’aller d’un bor
 - Déposer l’argent
 - Sortie du terrain
 
-![Board](
+![Board](https://github.com/EnjoyBacon7/Algorithmique/blob/main/Exercices/1XX%20-%20Algorithme/Exo%20108/Ex108_Board.png)
 
 Remarque :
 
