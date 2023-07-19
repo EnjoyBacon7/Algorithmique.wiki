@@ -17,7 +17,7 @@ Ecrire le minimum d’instructions qui permet à un robot "R" de monter cet esca
     Bloc d'instructions
     Fin Pour
 
-[Board](https://github.com/EnjoyBacon7/Algorithmique/blob/main/Exercices/1XX%20-%20Algorithme/Exo%20104/Ex104_Board.png)
+![Board](https://github.com/EnjoyBacon7/Algorithmique/blob/main/Exercices/1XX%20-%20Algorithme/Exo%20104/Ex104_Board.png)
 
 Remarque :
 
