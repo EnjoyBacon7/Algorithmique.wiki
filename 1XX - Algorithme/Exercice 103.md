@@ -1,7 +1,8 @@
 <div align="center">
 
 [Exercice Précédent (102)](Exercice%20102) -
-[Retour aux exercices 1XX](Algorithme)
+[Retour aux exercices 1XX](Algorithme) -
+[Exercice Suivant (104)](Exercice%20104)
 
 </div>
 
@@ -30,6 +31,7 @@ La première fois qu'on nous demande un algorithme. Un algorithme en langage nat
 <div align="center">
 
 [Exercice Précédent (102)](Exercice%20102) -
-[Retour aux exercices 1XX](Algorithme)
+[Retour aux exercices 1XX](Algorithme) -
+[Exercice Suivant (104)](Exercice%20104)
 
 </div>

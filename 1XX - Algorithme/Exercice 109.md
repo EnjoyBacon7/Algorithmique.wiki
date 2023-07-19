@@ -86,7 +86,7 @@ billets[i]
 
 Une liste est une variable qui peut stocker plusieurs valeurs. Pour sélectionner une valeur, on utilise l'indice de la valeur dans la liste. Par exemple, `billets[0]` contient la valeur `500`, `billets[1]` contient la valeur `100`, etc. Cela rend les boucles beaucoup plus interessantes car on peut maintenant executer les mêmes opérations sur plusieurs valeurs.
 
-#### Les Opérateurs '/' et 'e'
+#### Les Opérateurs '/' et '%'
 
 ```
 NbBillets[i] ← monnaie / billets[i]
