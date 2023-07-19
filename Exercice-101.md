@@ -15,8 +15,7 @@ ces instructions à votre disposition :
 - Monter d’une case
 - Descendre d’une case
 
-
-![Board](Ex101_Board)
+![Board](https://github.com/EnjoyBacon7/Algorithmique/blob/main/Exercices/1XX%20-%20Algorithme/Exo%20101/Ex101_Board.png)
 
 ### Corrigé
 
