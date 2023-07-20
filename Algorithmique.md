@@ -11,6 +11,8 @@ Discord : enjoybacon7
 
 Les ACD et DTIs demandés ne sont pas faits (par manque de temps).
 
+La priorité est d'obtenir des corrigés. Les commentaires seront ajoutés une fois les exercices finis.
+
 ## Sommaire
 
  - [Décomposition de Problème et Algorithme (101 - 117)](Algorithme)
